@@ -1,0 +1,12 @@
+{
+  "name": "KIRA Learn",
+  "short_name": "KIRA Learn",
+  "description": "منصة كورسات ومسارات تعلّم: تقدّم، أهداف، سلسلة أيام، ومدرّس محلي.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#08060c",
+  "theme_color": "#08060c",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
